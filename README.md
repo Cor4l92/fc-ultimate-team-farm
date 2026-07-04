@@ -272,6 +272,11 @@ fc-ultimate-team-farm/
 ├── README.md                    # Este arquivo
 ├── SKILL.md                     # Skill completa pra agentes AI
 ├── .gitignore                   # Protege seus .env e tokens
+├── demo/                        # Screenshots e vídeo do farm em ação
+│   ├── screenshot_1_dme_results.png
+│   ├── screenshot_2_squad_builder.png
+│   ├── screenshot_3_farm_complete.png
+│   └── farm_demo.mp4            # Vídeo completo da automação
 ├── references/
 │   ├── paletools-injection.md   # Injeção automática do Paletools
 │   ├── dme-mapping.md           # Mapeamento de DMEs e recompensas
